@@ -63,10 +63,10 @@
     "**/google-gax/uuid": "^11.1.1",
     "**/googleapis-common/uuid": "^11.1.1",
     "**/teeny-request/uuid": "^11.1.1",
-    "**/archiver-utils/glob": "15.0.5",
-    "**/rimraf/glob": "15.0.5",
-    "firebase-tools/glob": "15.0.5",
-    "firebase-tools/exegesis/glob": "15.0.5",
-    "glob/minimatch": "11.0.14"
+    "**/archiver-utils/glob": "15.0.7",
+    "**/rimraf/glob": "15.0.7",
+    "firebase-tools/glob": "15.0.7",
+    "firebase-tools/exegesis/glob": "15.0.7",
+    "glob/minimatch": "11.0.15"
   }
 }
